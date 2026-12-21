@@ -16,7 +16,7 @@ fi
 
 token=$(cat .github-token)
 
-curl --silent -L \
+git push && curl --silent -L \
   -H "Accept: application/vnd.github+json" \
   -H "Authorization: Bearer $token" \
   -H "X-GitHub-Api-Version: 2022-11-28" \
